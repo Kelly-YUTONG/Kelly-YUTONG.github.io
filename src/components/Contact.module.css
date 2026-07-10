@@ -1,0 +1,42 @@
+.contact {
+  border-top: 1px solid var(--line);
+  padding-bottom: 3rem;
+}
+
+.availability {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+  max-width: 28rem;
+}
+
+.email {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 0.2rem;
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.email:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.footer {
+  margin-top: 4.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.footer p {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
